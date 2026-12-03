@@ -1,0 +1,7 @@
+GIS conversion notes
+
+Three damaged line layers were salvaged as partial GeoJSON at the user's direction. Each source declares 36 rows but contains only 35 complete geometry records. The exports contain those 35 records and their available attributes; one missing feature per layer could not be recovered. The original shapefile components are retained in a local backup outside this repository.
+
+- Sindhubesi SS/Gorje Bhagawati feeder/GorjeBhagawati_DL.geojson: 35 of 36
+- Sindhubesi SS/Ramkot Feeder/Ramkot_DL.geojson: 35 of 36
+- Sindhubesi SS/Rupa feeder/Rupa_DL.geojson: 35 of 36
